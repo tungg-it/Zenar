@@ -4,7 +4,7 @@
 
 [English](README.md) · [Tiếng Việt](README.vi.md) · **简体中文** · [日本語](README.ja.md)
 
-[![Version](https://img.shields.io/badge/version-0.1.0-blue)](https://zenar.tungit.io.vn/index.html)
+[![Version](https://img.shields.io/badge/version-0.1.1-blue)](https://zenar.tungit.io.vn/index.html)
 [![Platforms](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey)](#下载与安装)
 ![Built with Tauri + Rust](https://img.shields.io/badge/built%20with-Tauri%20%2B%20Rust-orange)
 ![No telemetry](https://img.shields.io/badge/telemetry-none-green)
@@ -90,19 +90,19 @@
 
 ## 下载与安装
 
-**最新版本：0.1.0**
+**最新版本：0.1.1**
 
 你需要**安装 Git 并登录你的 Git 托管**（例如通过 Git Credential Manager）。如有缺失，Zenar 会检查并引导你。Linux 还需要 WebKitGTK 4.1（`libwebkit2gtk-4.1`）。
 
 | 系统 | 下载文件 |
 | --- | --- |
-| **macOS**：通用版，支持 Apple Silicon 和 Intel | [`Zenar_0.1.0_universal.dmg`](https://zenar.tungit.io.vn/stable/0.1.0/Zenar_0.1.0_universal.dmg) |
-| **Windows**：64 位 Windows 安装程序 | [`Zenar_0.1.0_x64-setup.exe`](https://zenar.tungit.io.vn/stable/0.1.0/Zenar_0.1.0_x64-setup.exe) |
-| **Windows**：便携版，无需安装（解压后运行 `Zenar.exe`） | [`Zenar_0.1.0_x64-portable.zip`](https://zenar.tungit.io.vn/stable/0.1.0/Zenar_0.1.0_x64-portable.zip) |
-| **Linux**：AppImage，适用于大多数发行版，可自动更新 | [`Zenar_0.1.0_amd64.AppImage`](https://zenar.tungit.io.vn/stable/0.1.0/Zenar_0.1.0_amd64.AppImage) |
-| **Linux**：`.deb`，适用于 Ubuntu、Debian 及基于 Debian 的发行版 | [`Zenar_0.1.0_amd64.deb`](https://zenar.tungit.io.vn/stable/0.1.0/Zenar_0.1.0_amd64.deb) |
-| **Linux**：`.rpm`，适用于 Fedora、RHEL、openSUSE | [`Zenar-0.1.0-1.x86_64.rpm`](https://zenar.tungit.io.vn/stable/0.1.0/Zenar-0.1.0-1.x86_64.rpm) |
-| **Linux**：`.tar.xz`，适用于 Arch、CachyOS 及其他发行版，无需 AppImage 或安装包 | [`Zenar_0.1.0_amd64.tar.xz`](https://zenar.tungit.io.vn/stable/0.1.0/Zenar_0.1.0_amd64.tar.xz) |
+| **macOS**：通用版，支持 Apple Silicon 和 Intel | [`Zenar_0.1.1_universal.dmg`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar_0.1.1_universal.dmg) |
+| **Windows**：64 位 Windows 安装程序 | [`Zenar_0.1.1_x64-setup.exe`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar_0.1.1_x64-setup.exe) |
+| **Windows**：便携版，无需安装（解压后运行 `Zenar.exe`） | [`Zenar_0.1.1_x64-portable.zip`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar_0.1.1_x64-portable.zip) |
+| **Linux**：AppImage，适用于大多数发行版，可自动更新 | [`Zenar_0.1.1_amd64.AppImage`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar_0.1.1_amd64.AppImage) |
+| **Linux**：`.deb`，适用于 Ubuntu、Debian 及基于 Debian 的发行版 | [`Zenar_0.1.1_amd64.deb`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar_0.1.1_amd64.deb) |
+| **Linux**：`.rpm`，适用于 Fedora、RHEL、openSUSE | [`Zenar-0.1.1-1.x86_64.rpm`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar-0.1.1-1.x86_64.rpm) |
+| **Linux**：`.tar.xz`，适用于 Arch、CachyOS 及其他发行版，无需 AppImage 或安装包 | [`Zenar_0.1.1_amd64.tar.xz`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar_0.1.1_amd64.tar.xz) |
 
 ### macOS
 
@@ -134,32 +134,32 @@ Windows 支持仍处于实验阶段。新版本请在本页手动下载。
 任意发行版（AppImage，可自动更新）。在下载所在的文件夹中运行：
 
 ```sh
-chmod +x Zenar_0.1.0_amd64.AppImage && ./Zenar_0.1.0_amd64.AppImage
+chmod +x Zenar_0.1.1_amd64.AppImage && ./Zenar_0.1.1_amd64.AppImage
 ```
 
 Debian / Ubuntu：
 
 ```sh
-sudo apt install ./Zenar_0.1.0_amd64.deb
+sudo apt install ./Zenar_0.1.1_amd64.deb
 ```
 
 Fedora / RHEL：
 
 ```sh
-sudo dnf install ./Zenar-0.1.0-1.x86_64.rpm
+sudo dnf install ./Zenar-0.1.1-1.x86_64.rpm
 ```
 
 openSUSE：
 
 ```sh
-sudo zypper install ./Zenar-0.1.0-1.x86_64.rpm
+sudo zypper install ./Zenar-0.1.1-1.x86_64.rpm
 ```
 
 Arch / CachyOS / 其他发行版（`.tar.xz`）。`install.sh` 会把 Zenar 复制到 `~/.local`（用 `sudo` 运行时为 `/usr/local`）并添加到应用菜单；`./install.sh --uninstall` 可卸载。也可以不安装，直接运行 `bin/zenar`。在其他发行版上，请用你的包管理器代替 `pacman` 安装 WebKitGTK 4.1 和 Git：
 
 ```sh
 sudo pacman -S --needed webkit2gtk-4.1 git
-tar -xJf Zenar_0.1.0_amd64.tar.xz && ./Zenar_0.1.0_amd64/install.sh
+tar -xJf Zenar_0.1.1_amd64.tar.xz && ./Zenar_0.1.1_amd64/install.sh
 ```
 
 AppImage 会自动更新；`.deb`、`.rpm` 和 `.tar.xz` 在有新版本时会打开下载页面。

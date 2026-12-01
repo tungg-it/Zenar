@@ -4,7 +4,7 @@
 
 [English](README.md) · **Tiếng Việt** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-[![Version](https://img.shields.io/badge/version-0.1.0-blue)](https://zenar.tungit.io.vn/index.html)
+[![Version](https://img.shields.io/badge/version-0.1.1-blue)](https://zenar.tungit.io.vn/index.html)
 [![Platforms](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey)](#tải-và-cài-đặt)
 ![Built with Tauri + Rust](https://img.shields.io/badge/built%20with-Tauri%20%2B%20Rust-orange)
 ![No telemetry](https://img.shields.io/badge/telemetry-none-green)
@@ -90,19 +90,19 @@ So sánh dựa trên tài liệu công khai của Postman, Bruno và Insomnia t�
 
 ## Tải và cài đặt
 
-**Phiên bản mới nhất: 0.1.0**
+**Phiên bản mới nhất: 0.1.1**
 
 Cần **Git trên máy và đã đăng nhập host Git** (ví dụ qua Git Credential Manager). Zenar kiểm tra và hướng dẫn nếu còn thiếu. Linux cần thêm WebKitGTK 4.1 (`libwebkit2gtk-4.1`).
 
 | Hệ điều hành | File cần tải |
 | --- | --- |
-| **macOS**: bản universal, chạy trên Apple Silicon và Intel | [`Zenar_0.1.0_universal.dmg`](https://zenar.tungit.io.vn/stable/0.1.0/Zenar_0.1.0_universal.dmg) |
-| **Windows**: bộ cài cho Windows 64-bit | [`Zenar_0.1.0_x64-setup.exe`](https://zenar.tungit.io.vn/stable/0.1.0/Zenar_0.1.0_x64-setup.exe) |
-| **Windows**: bản portable, không cần cài (giải nén rồi chạy `Zenar.exe`) | [`Zenar_0.1.0_x64-portable.zip`](https://zenar.tungit.io.vn/stable/0.1.0/Zenar_0.1.0_x64-portable.zip) |
-| **Linux**: AppImage, chạy trên hầu hết bản phân phối, tự cập nhật | [`Zenar_0.1.0_amd64.AppImage`](https://zenar.tungit.io.vn/stable/0.1.0/Zenar_0.1.0_amd64.AppImage) |
-| **Linux**: `.deb` cho Ubuntu, Debian và các bản dựa trên Debian | [`Zenar_0.1.0_amd64.deb`](https://zenar.tungit.io.vn/stable/0.1.0/Zenar_0.1.0_amd64.deb) |
-| **Linux**: `.rpm` cho Fedora, RHEL, openSUSE | [`Zenar-0.1.0-1.x86_64.rpm`](https://zenar.tungit.io.vn/stable/0.1.0/Zenar-0.1.0-1.x86_64.rpm) |
-| **Linux**: `.tar.xz` cho Arch, CachyOS và các bản phân phối khác, không cần AppImage hay gói cài | [`Zenar_0.1.0_amd64.tar.xz`](https://zenar.tungit.io.vn/stable/0.1.0/Zenar_0.1.0_amd64.tar.xz) |
+| **macOS**: bản universal, chạy trên Apple Silicon và Intel | [`Zenar_0.1.1_universal.dmg`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar_0.1.1_universal.dmg) |
+| **Windows**: bộ cài cho Windows 64-bit | [`Zenar_0.1.1_x64-setup.exe`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar_0.1.1_x64-setup.exe) |
+| **Windows**: bản portable, không cần cài (giải nén rồi chạy `Zenar.exe`) | [`Zenar_0.1.1_x64-portable.zip`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar_0.1.1_x64-portable.zip) |
+| **Linux**: AppImage, chạy trên hầu hết bản phân phối, tự cập nhật | [`Zenar_0.1.1_amd64.AppImage`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar_0.1.1_amd64.AppImage) |
+| **Linux**: `.deb` cho Ubuntu, Debian và các bản dựa trên Debian | [`Zenar_0.1.1_amd64.deb`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar_0.1.1_amd64.deb) |
+| **Linux**: `.rpm` cho Fedora, RHEL, openSUSE | [`Zenar-0.1.1-1.x86_64.rpm`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar-0.1.1-1.x86_64.rpm) |
+| **Linux**: `.tar.xz` cho Arch, CachyOS và các bản phân phối khác, không cần AppImage hay gói cài | [`Zenar_0.1.1_amd64.tar.xz`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar_0.1.1_amd64.tar.xz) |
 
 ### macOS
 
@@ -134,32 +134,32 @@ Hỗ trợ Windows đang ở giai đoạn thử nghiệm. Bản mới tải lạ
 Mọi bản phân phối (AppImage, tự cập nhật). Chạy trong thư mục chứa file vừa tải:
 
 ```sh
-chmod +x Zenar_0.1.0_amd64.AppImage && ./Zenar_0.1.0_amd64.AppImage
+chmod +x Zenar_0.1.1_amd64.AppImage && ./Zenar_0.1.1_amd64.AppImage
 ```
 
 Debian / Ubuntu:
 
 ```sh
-sudo apt install ./Zenar_0.1.0_amd64.deb
+sudo apt install ./Zenar_0.1.1_amd64.deb
 ```
 
 Fedora / RHEL:
 
 ```sh
-sudo dnf install ./Zenar-0.1.0-1.x86_64.rpm
+sudo dnf install ./Zenar-0.1.1-1.x86_64.rpm
 ```
 
 openSUSE:
 
 ```sh
-sudo zypper install ./Zenar-0.1.0-1.x86_64.rpm
+sudo zypper install ./Zenar-0.1.1-1.x86_64.rpm
 ```
 
 Arch / CachyOS / bản phân phối khác (`.tar.xz`). `install.sh` chép Zenar vào `~/.local` (hoặc `/usr/local` khi chạy với `sudo`) và thêm vào menu ứng dụng; `./install.sh --uninstall` để gỡ. Cũng có thể chạy thẳng `bin/zenar` mà không cần cài. Ở bản phân phối khác, cài WebKitGTK 4.1 và Git bằng trình quản lý gói của bạn thay cho `pacman`:
 
 ```sh
 sudo pacman -S --needed webkit2gtk-4.1 git
-tar -xJf Zenar_0.1.0_amd64.tar.xz && ./Zenar_0.1.0_amd64/install.sh
+tar -xJf Zenar_0.1.1_amd64.tar.xz && ./Zenar_0.1.1_amd64/install.sh
 ```
 
 AppImage tự cập nhật; `.deb`, `.rpm` và `.tar.xz` mở trang tải về khi có bản mới.

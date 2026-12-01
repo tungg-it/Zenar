@@ -4,7 +4,7 @@
 
 [English](README.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh-CN.md) · **日本語**
 
-[![Version](https://img.shields.io/badge/version-0.1.0-blue)](https://zenar.tungit.io.vn/index.html)
+[![Version](https://img.shields.io/badge/version-0.1.1-blue)](https://zenar.tungit.io.vn/index.html)
 [![Platforms](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey)](#ダウンロードとインストール)
 ![Built with Tauri + Rust](https://img.shields.io/badge/built%20with-Tauri%20%2B%20Rust-orange)
 ![No telemetry](https://img.shields.io/badge/telemetry-none-green)
@@ -90,19 +90,19 @@ HTTPS で使えるあらゆる Git ホストに対応：GitHub、GitLab.com、�
 
 ## ダウンロードとインストール
 
-**最新バージョン：0.1.0**
+**最新バージョン：0.1.1**
 
 **Git がインストールされ、Git ホストにサインイン済み**である必要があります（例：Git Credential Manager）。不足があれば Zenar が確認して案内します。Linux では WebKitGTK 4.1（`libwebkit2gtk-4.1`）も必要です。
 
 | OS | ダウンロードするファイル |
 | --- | --- |
-| **macOS**：Apple Silicon と Intel 向けのユニバーサルビルド | [`Zenar_0.1.0_universal.dmg`](https://zenar.tungit.io.vn/stable/0.1.0/Zenar_0.1.0_universal.dmg) |
-| **Windows**：64 ビット Windows 用インストーラー | [`Zenar_0.1.0_x64-setup.exe`](https://zenar.tungit.io.vn/stable/0.1.0/Zenar_0.1.0_x64-setup.exe) |
-| **Windows**：ポータブル版、インストール不要（展開して `Zenar.exe` を実行） | [`Zenar_0.1.0_x64-portable.zip`](https://zenar.tungit.io.vn/stable/0.1.0/Zenar_0.1.0_x64-portable.zip) |
-| **Linux**：AppImage、ほとんどのディストリビューションで動作、自動アップデート | [`Zenar_0.1.0_amd64.AppImage`](https://zenar.tungit.io.vn/stable/0.1.0/Zenar_0.1.0_amd64.AppImage) |
-| **Linux**：`.deb`、Ubuntu、Debian および Debian 系 | [`Zenar_0.1.0_amd64.deb`](https://zenar.tungit.io.vn/stable/0.1.0/Zenar_0.1.0_amd64.deb) |
-| **Linux**：`.rpm`、Fedora、RHEL、openSUSE | [`Zenar-0.1.0-1.x86_64.rpm`](https://zenar.tungit.io.vn/stable/0.1.0/Zenar-0.1.0-1.x86_64.rpm) |
-| **Linux**：`.tar.xz`、Arch、CachyOS などのディストリビューション向け。AppImage やパッケージ不要 | [`Zenar_0.1.0_amd64.tar.xz`](https://zenar.tungit.io.vn/stable/0.1.0/Zenar_0.1.0_amd64.tar.xz) |
+| **macOS**：Apple Silicon と Intel 向けのユニバーサルビルド | [`Zenar_0.1.1_universal.dmg`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar_0.1.1_universal.dmg) |
+| **Windows**：64 ビット Windows 用インストーラー | [`Zenar_0.1.1_x64-setup.exe`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar_0.1.1_x64-setup.exe) |
+| **Windows**：ポータブル版、インストール不要（展開して `Zenar.exe` を実行） | [`Zenar_0.1.1_x64-portable.zip`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar_0.1.1_x64-portable.zip) |
+| **Linux**：AppImage、ほとんどのディストリビューションで動作、自動アップデート | [`Zenar_0.1.1_amd64.AppImage`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar_0.1.1_amd64.AppImage) |
+| **Linux**：`.deb`、Ubuntu、Debian および Debian 系 | [`Zenar_0.1.1_amd64.deb`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar_0.1.1_amd64.deb) |
+| **Linux**：`.rpm`、Fedora、RHEL、openSUSE | [`Zenar-0.1.1-1.x86_64.rpm`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar-0.1.1-1.x86_64.rpm) |
+| **Linux**：`.tar.xz`、Arch、CachyOS などのディストリビューション向け。AppImage やパッケージ不要 | [`Zenar_0.1.1_amd64.tar.xz`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar_0.1.1_amd64.tar.xz) |
 
 ### macOS
 
@@ -134,32 +134,32 @@ Windows 対応は試験的です。新しいバージョンはこのページか
 すべてのディストリビューション（AppImage、自動アップデート）。ダウンロードしたフォルダで実行します：
 
 ```sh
-chmod +x Zenar_0.1.0_amd64.AppImage && ./Zenar_0.1.0_amd64.AppImage
+chmod +x Zenar_0.1.1_amd64.AppImage && ./Zenar_0.1.1_amd64.AppImage
 ```
 
 Debian / Ubuntu：
 
 ```sh
-sudo apt install ./Zenar_0.1.0_amd64.deb
+sudo apt install ./Zenar_0.1.1_amd64.deb
 ```
 
 Fedora / RHEL：
 
 ```sh
-sudo dnf install ./Zenar-0.1.0-1.x86_64.rpm
+sudo dnf install ./Zenar-0.1.1-1.x86_64.rpm
 ```
 
 openSUSE：
 
 ```sh
-sudo zypper install ./Zenar-0.1.0-1.x86_64.rpm
+sudo zypper install ./Zenar-0.1.1-1.x86_64.rpm
 ```
 
 Arch / CachyOS / その他のディストリビューション（`.tar.xz`）。`install.sh` は Zenar を `~/.local`（`sudo` で実行した場合は `/usr/local`）にコピーし、アプリメニューに追加します。`./install.sh --uninstall` で削除できます。インストールせずに `bin/zenar` を直接実行することもできます。他のディストリビューションでは `pacman` の代わりにパッケージマネージャーで WebKitGTK 4.1 と Git をインストールしてください：
 
 ```sh
 sudo pacman -S --needed webkit2gtk-4.1 git
-tar -xJf Zenar_0.1.0_amd64.tar.xz && ./Zenar_0.1.0_amd64/install.sh
+tar -xJf Zenar_0.1.1_amd64.tar.xz && ./Zenar_0.1.1_amd64/install.sh
 ```
 
 AppImage は自動でアップデートされます。`.deb`、`.rpm`、`.tar.xz` は新しいバージョンが出るとダウンロードページを開きます。
