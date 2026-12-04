@@ -4,7 +4,7 @@
 
 [English](README.md) · **Tiếng Việt** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-[![Version](https://img.shields.io/badge/version-0.1.1-blue)](https://zenar.tungit.io.vn/index.html)
+[![Version](https://img.shields.io/badge/version-0.2.0-blue)](https://zenar.tungit.io.vn/index.html)
 [![Platforms](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey)](#tải-và-cài-đặt)
 ![Built with Tauri + Rust](https://img.shields.io/badge/built%20with-Tauri%20%2B%20Rust-orange)
 ![No telemetry](https://img.shields.io/badge/telemetry-none-green)
@@ -48,6 +48,7 @@ Collection của team nên nằm cạnh code, không nằm trên cloud của ai 
 - **Viewer chỉ đọc.** Ai chỉ có quyền đọc repo thì chạy request được, không Save được.
 - **Lịch sử request.** Mỗi lần gửi đều được ghi lại, mở lại để xem response cũ.
 - **Dán lệnh cURL.** Dán lệnh cURL vào thanh URL là thành Request, đủ header, body và auth.
+- **Cho AI agent dùng thay bạn.** Claude Code, Cursor hay bất kỳ MCP client nào cũng đọc, sửa, gửi và Save Request được, ngay trên máy bạn, kể cả khi app đang đóng. Thay đổi của agent là Draft cho đến khi nó Save, commit có dòng `Saved-by: Agent`, agent không bao giờ thấy giá trị Secret và không xử lý Conflict. Copy config ở **Settings → Agent**.
 - **Nhẹ, khởi động nhanh.** Lõi Rust trên Tauri, không phải Electron. Giao diện sáng/tối. Tự cập nhật, có chữ ký số.
 
 <p align="center"><img src="assets/import.png" alt="Menu Import của Zenar: Collection từ Postman hoặc Environment từ Postman, .env" width="900"></p>
@@ -90,19 +91,19 @@ So sánh dựa trên tài liệu công khai của Postman, Bruno và Insomnia t�
 
 ## Tải và cài đặt
 
-**Phiên bản mới nhất: 0.1.1**
+**Phiên bản mới nhất: 0.2.0**
 
 Cần **Git trên máy và đã đăng nhập host Git** (ví dụ qua Git Credential Manager). Zenar kiểm tra và hướng dẫn nếu còn thiếu. Linux cần thêm WebKitGTK 4.1 (`libwebkit2gtk-4.1`).
 
 | Hệ điều hành | File cần tải |
 | --- | --- |
-| **macOS**: bản universal, chạy trên Apple Silicon và Intel | [`Zenar_0.1.1_universal.dmg`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar_0.1.1_universal.dmg) |
-| **Windows**: bộ cài cho Windows 64-bit | [`Zenar_0.1.1_x64-setup.exe`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar_0.1.1_x64-setup.exe) |
-| **Windows**: bản portable, không cần cài (giải nén rồi chạy `Zenar.exe`) | [`Zenar_0.1.1_x64-portable.zip`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar_0.1.1_x64-portable.zip) |
-| **Linux**: AppImage, chạy trên hầu hết bản phân phối, tự cập nhật | [`Zenar_0.1.1_amd64.AppImage`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar_0.1.1_amd64.AppImage) |
-| **Linux**: `.deb` cho Ubuntu, Debian và các bản dựa trên Debian | [`Zenar_0.1.1_amd64.deb`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar_0.1.1_amd64.deb) |
-| **Linux**: `.rpm` cho Fedora, RHEL, openSUSE | [`Zenar-0.1.1-1.x86_64.rpm`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar-0.1.1-1.x86_64.rpm) |
-| **Linux**: `.tar.xz` cho Arch, CachyOS và các bản phân phối khác, không cần AppImage hay gói cài | [`Zenar_0.1.1_amd64.tar.xz`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar_0.1.1_amd64.tar.xz) |
+| **macOS**: bản universal, chạy trên Apple Silicon và Intel | [`Zenar_0.2.0_universal.dmg`](https://zenar.tungit.io.vn/stable/0.2.0/Zenar_0.2.0_universal.dmg) |
+| **Windows**: bộ cài cho Windows 64-bit | [`Zenar_0.2.0_x64-setup.exe`](https://zenar.tungit.io.vn/stable/0.2.0/Zenar_0.2.0_x64-setup.exe) |
+| **Windows**: bản portable, không cần cài (giải nén rồi chạy `Zenar.exe`) | [`Zenar_0.2.0_x64-portable.zip`](https://zenar.tungit.io.vn/stable/0.2.0/Zenar_0.2.0_x64-portable.zip) |
+| **Linux**: AppImage, chạy trên hầu hết bản phân phối, tự cập nhật | [`Zenar_0.2.0_amd64.AppImage`](https://zenar.tungit.io.vn/stable/0.2.0/Zenar_0.2.0_amd64.AppImage) |
+| **Linux**: `.deb` cho Ubuntu, Debian và các bản dựa trên Debian | [`Zenar_0.2.0_amd64.deb`](https://zenar.tungit.io.vn/stable/0.2.0/Zenar_0.2.0_amd64.deb) |
+| **Linux**: `.rpm` cho Fedora, RHEL, openSUSE | [`Zenar-0.2.0-1.x86_64.rpm`](https://zenar.tungit.io.vn/stable/0.2.0/Zenar-0.2.0-1.x86_64.rpm) |
+| **Linux**: `.tar.xz` cho Arch, CachyOS và các bản phân phối khác, không cần AppImage hay gói cài | [`Zenar_0.2.0_amd64.tar.xz`](https://zenar.tungit.io.vn/stable/0.2.0/Zenar_0.2.0_amd64.tar.xz) |
 
 ### macOS
 
@@ -134,32 +135,32 @@ Hỗ trợ Windows đang ở giai đoạn thử nghiệm. Bản mới tải lạ
 Mọi bản phân phối (AppImage, tự cập nhật). Chạy trong thư mục chứa file vừa tải:
 
 ```sh
-chmod +x Zenar_0.1.1_amd64.AppImage && ./Zenar_0.1.1_amd64.AppImage
+chmod +x Zenar_0.2.0_amd64.AppImage && ./Zenar_0.2.0_amd64.AppImage
 ```
 
 Debian / Ubuntu:
 
 ```sh
-sudo apt install ./Zenar_0.1.1_amd64.deb
+sudo apt install ./Zenar_0.2.0_amd64.deb
 ```
 
 Fedora / RHEL:
 
 ```sh
-sudo dnf install ./Zenar-0.1.1-1.x86_64.rpm
+sudo dnf install ./Zenar-0.2.0-1.x86_64.rpm
 ```
 
 openSUSE:
 
 ```sh
-sudo zypper install ./Zenar-0.1.1-1.x86_64.rpm
+sudo zypper install ./Zenar-0.2.0-1.x86_64.rpm
 ```
 
 Arch / CachyOS / bản phân phối khác (`.tar.xz`). `install.sh` chép Zenar vào `~/.local` (hoặc `/usr/local` khi chạy với `sudo`) và thêm vào menu ứng dụng; `./install.sh --uninstall` để gỡ. Cũng có thể chạy thẳng `bin/zenar` mà không cần cài. Ở bản phân phối khác, cài WebKitGTK 4.1 và Git bằng trình quản lý gói của bạn thay cho `pacman`:
 
 ```sh
 sudo pacman -S --needed webkit2gtk-4.1 git
-tar -xJf Zenar_0.1.1_amd64.tar.xz && ./Zenar_0.1.1_amd64/install.sh
+tar -xJf Zenar_0.2.0_amd64.tar.xz && ./Zenar_0.2.0_amd64/install.sh
 ```
 
 AppImage tự cập nhật; `.deb`, `.rpm` và `.tar.xz` mở trang tải về khi có bản mới.
@@ -210,6 +211,8 @@ Zenar **công khai mã nguồn nhưng không phải mã nguồn mở**. Theo [Ze
 File ở dạng văn bản thường (trên macOS và Linux chỉ tài khoản của bạn đọc được) và không bao giờ vào repo.
 
 **Zenar có thu phí không?** Không. Zenar miễn phí, và mã nguồn được công khai để đọc và tự build. Chi phí hạ tầng duy nhất là nơi chứa file cập nhật.
+
+**AI agent có dùng được Zenar không?** Được, từ bản 0.2.0. Copy MCP config ở **Settings → Agent** vào Claude Code, Cursor hoặc MCP client khác. Agent làm việc bằng quyền của bạn trên máy bạn, nhưng không bao giờ thấy giá trị Secret và để Conflict lại cho bạn.
 
 ---
 

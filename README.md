@@ -4,7 +4,7 @@
 
 **English** · [Tiếng Việt](README.vi.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-[![Version](https://img.shields.io/badge/version-0.1.1-blue)](https://zenar.tungit.io.vn/index.html)
+[![Version](https://img.shields.io/badge/version-0.2.0-blue)](https://zenar.tungit.io.vn/index.html)
 [![Platforms](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey)](#download-and-install)
 ![Built with Tauri + Rust](https://img.shields.io/badge/built%20with-Tauri%20%2B%20Rust-orange)
 ![No telemetry](https://img.shields.io/badge/telemetry-none-green)
@@ -19,7 +19,7 @@ Website: [getzenar.vercel.app](https://getzenar.vercel.app)
 
 Works with any Git host over HTTPS: GitHub, GitLab.com, self-hosted GitLab, Gitea, Bitbucket, Forgejo, in-house Git.
 
-Keywords: API client, REST client, GraphQL client, Postman alternative, Bruno alternative, Insomnia alternative, offline API testing, Git-based API collection, API testing tool for teams, HTTP client desktop app.
+Keywords: API client, REST client, GraphQL client, Postman alternative, Bruno alternative, Insomnia alternative, offline API testing, Git-based API collection, API testing tool for teams, HTTP client desktop app, MCP server for AI agents.
 
 ## Why Zenar
 
@@ -48,6 +48,7 @@ Enough to replace Postman for daily work: send requests, read responses, write s
 - **Read-only Viewers.** Anyone with read-only repo access can run requests but not Save.
 - **Request history.** Every send is recorded, so you can reopen old responses.
 - **Paste cURL.** Paste a cURL command into the URL bar to get a Request with headers, body and auth.
+- **Let an AI agent use it.** Claude Code, Cursor or any MCP client can read, edit, send and Save Requests for you, on your machine, even with the app closed. Its edits are Drafts until it Saves, its commits are marked `Saved-by: Agent`, it never sees Secret values and never resolves a Conflict. Copy the config from **Settings → Agent**.
 - **Light and fast.** Rust core on Tauri, not Electron. Light and dark themes. Signed automatic updates.
 
 <p align="center"><img src="assets/import.png" alt="Zenar's Import menu: a Postman Collection, or an Environment from Postman or .env" width="900"></p>
@@ -90,19 +91,19 @@ Based on Postman's, Bruno's and Insomnia's public documentation at the time of w
 
 ## Download and install
 
-**Latest version: 0.1.1**
+**Latest version: 0.2.0**
 
 You need **Git installed and signed in to your Git host** (for example via Git Credential Manager). Zenar checks and guides you if anything is missing. Linux also needs WebKitGTK 4.1 (`libwebkit2gtk-4.1`).
 
 | OS | File to download |
 | --- | --- |
-| **macOS**: universal build for Apple Silicon and Intel | [`Zenar_0.1.1_universal.dmg`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar_0.1.1_universal.dmg) |
-| **Windows**: installer for 64-bit Windows | [`Zenar_0.1.1_x64-setup.exe`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar_0.1.1_x64-setup.exe) |
-| **Windows**: portable, no install (unzip and run `Zenar.exe`) | [`Zenar_0.1.1_x64-portable.zip`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar_0.1.1_x64-portable.zip) |
-| **Linux**: AppImage, runs on most distributions, updates itself | [`Zenar_0.1.1_amd64.AppImage`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar_0.1.1_amd64.AppImage) |
-| **Linux**: `.deb` for Ubuntu, Debian and Debian-based distributions | [`Zenar_0.1.1_amd64.deb`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar_0.1.1_amd64.deb) |
-| **Linux**: `.rpm` for Fedora, RHEL, openSUSE | [`Zenar-0.1.1-1.x86_64.rpm`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar-0.1.1-1.x86_64.rpm) |
-| **Linux**: `.tar.xz` for Arch, CachyOS and other distros, no AppImage or package needed | [`Zenar_0.1.1_amd64.tar.xz`](https://zenar.tungit.io.vn/stable/0.1.1/Zenar_0.1.1_amd64.tar.xz) |
+| **macOS**: universal build for Apple Silicon and Intel | [`Zenar_0.2.0_universal.dmg`](https://zenar.tungit.io.vn/stable/0.2.0/Zenar_0.2.0_universal.dmg) |
+| **Windows**: installer for 64-bit Windows | [`Zenar_0.2.0_x64-setup.exe`](https://zenar.tungit.io.vn/stable/0.2.0/Zenar_0.2.0_x64-setup.exe) |
+| **Windows**: portable, no install (unzip and run `Zenar.exe`) | [`Zenar_0.2.0_x64-portable.zip`](https://zenar.tungit.io.vn/stable/0.2.0/Zenar_0.2.0_x64-portable.zip) |
+| **Linux**: AppImage, runs on most distributions, updates itself | [`Zenar_0.2.0_amd64.AppImage`](https://zenar.tungit.io.vn/stable/0.2.0/Zenar_0.2.0_amd64.AppImage) |
+| **Linux**: `.deb` for Ubuntu, Debian and Debian-based distributions | [`Zenar_0.2.0_amd64.deb`](https://zenar.tungit.io.vn/stable/0.2.0/Zenar_0.2.0_amd64.deb) |
+| **Linux**: `.rpm` for Fedora, RHEL, openSUSE | [`Zenar-0.2.0-1.x86_64.rpm`](https://zenar.tungit.io.vn/stable/0.2.0/Zenar-0.2.0-1.x86_64.rpm) |
+| **Linux**: `.tar.xz` for Arch, CachyOS and other distros, no AppImage or package needed | [`Zenar_0.2.0_amd64.tar.xz`](https://zenar.tungit.io.vn/stable/0.2.0/Zenar_0.2.0_amd64.tar.xz) |
 
 ### macOS
 
@@ -134,32 +135,32 @@ Windows support is experimental. Download new versions from this page.
 Any distro (AppImage, updates itself). Run it in the folder you downloaded to:
 
 ```sh
-chmod +x Zenar_0.1.1_amd64.AppImage && ./Zenar_0.1.1_amd64.AppImage
+chmod +x Zenar_0.2.0_amd64.AppImage && ./Zenar_0.2.0_amd64.AppImage
 ```
 
 Debian / Ubuntu:
 
 ```sh
-sudo apt install ./Zenar_0.1.1_amd64.deb
+sudo apt install ./Zenar_0.2.0_amd64.deb
 ```
 
 Fedora / RHEL:
 
 ```sh
-sudo dnf install ./Zenar-0.1.1-1.x86_64.rpm
+sudo dnf install ./Zenar-0.2.0-1.x86_64.rpm
 ```
 
 openSUSE:
 
 ```sh
-sudo zypper install ./Zenar-0.1.1-1.x86_64.rpm
+sudo zypper install ./Zenar-0.2.0-1.x86_64.rpm
 ```
 
 Arch / CachyOS / any other distro (`.tar.xz`). `install.sh` copies Zenar into `~/.local` (or `/usr/local` with `sudo`) and adds it to the app menu; `./install.sh --uninstall` removes it. You can also run `bin/zenar` without installing. On other distros install WebKitGTK 4.1 and Git with your package manager instead of `pacman`:
 
 ```sh
 sudo pacman -S --needed webkit2gtk-4.1 git
-tar -xJf Zenar_0.1.1_amd64.tar.xz && ./Zenar_0.1.1_amd64/install.sh
+tar -xJf Zenar_0.2.0_amd64.tar.xz && ./Zenar_0.2.0_amd64/install.sh
 ```
 
 AppImage updates itself; `.deb`, `.rpm` and `.tar.xz` open the download page when a new version is out.
@@ -210,6 +211,8 @@ Zenar is **source available, not open source**. Under the [Zenar Source-Availabl
 The file is plain text (on macOS and Linux only your user can read it) and never enters the repo.
 
 **Does Zenar cost anything?** No. Zenar is free, and its source is available to read and build. Its only infrastructure cost is hosting the update files.
+
+**Can an AI agent use Zenar?** Yes, from version 0.2.0. Copy the MCP config from **Settings → Agent** into Claude Code, Cursor or another MCP client. The agent works with your access on your machine, but never sees Secret values and leaves Conflicts to you.
 
 ---
 
