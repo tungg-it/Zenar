@@ -9,7 +9,7 @@
 ![Built with Tauri + Rust](https://img.shields.io/badge/built%20with-Tauri%20%2B%20Rust-orange)
 ![No telemetry](https://img.shields.io/badge/telemetry-none-green)
 
-**Zenar là app desktop gọi API miễn phí, công khai mã nguồn (thay thế Postman, Bruno), lưu Collection trong repo Git của team. Git chạy ngầm: bạn chỉ thấy Save và Conflict. Dev, QA hay BA đều dùng được.**
+**Zenar là app desktop gọi API miễn phí, công khai mã nguồn (thay thế Postman, Bruno), lưu Collection trong repo Git của team. Git chạy ngầm: bạn chỉ thấy Save và Conflict. Dev, QA hay BA đều dùng được. AI agent (Claude Code, Cursor, MCP client bất kỳ) kết nối qua MCP server có sẵn trong Zenar và làm việc với Collection như bạn.**
 
 Website: [getzenar.vercel.app](https://getzenar.vercel.app)
 
@@ -17,7 +17,7 @@ Website: [getzenar.vercel.app](https://getzenar.vercel.app)
 
 > Miễn phí · Công khai mã nguồn · Không cần tài khoản. Zenar là app desktop native (Tauri + Rust), không phải Electron. Không đăng nhập, không telemetry, không có server riêng. Chạy được offline.
 
-Chạy với mọi host Git qua HTTPS: GitHub, GitLab.com, GitLab tự host, Gitea, Bitbucket, Forgejo, repo Git nội bộ.
+Chạy với mọi host Git qua HTTPS hoặc SSH: GitHub, GitLab.com, GitLab tự host, Gitea, Bitbucket, Forgejo, repo Git nội bộ.
 
 Từ khoá: API client, REST client, GraphQL client, thay thế Postman, thay thế Bruno, test API offline, collection API lưu bằng Git, công cụ test API cho đội nhóm.
 
@@ -58,7 +58,7 @@ Collection của team nên nằm cạnh code, không nằm trên cloud của ai 
 Từ repo trống đến cả team dùng chung trong 3 phút:
 
 1. **Tạo repo trống** trên GitHub, GitLab (cả GitLab tự host), Gitea hay Bitbucket. Ai có quyền repo là Member.
-2. **Dán URL HTTPS vào Zenar.** Zenar dùng Git và credential helper có sẵn trên máy, nên proxy và chứng chỉ của công ty vẫn có hiệu lực.
+2. **Dán URL HTTPS hoặc SSH vào Zenar** (`https://…`, `git@host:team/repo.git` hoặc `ssh://…`). Zenar dùng Git, credential helper và SSH key có sẵn trên máy, kể cả alias trong `~/.ssh/config`, nên proxy và chứng chỉ của công ty vẫn có hiệu lực.
 3. **Import từ Postman hoặc tạo Request mới.** Mỗi Request thành một file YAML dễ đọc (ví dụ `orders/create-order.yaml`), review được ngay trên trang web của host Git, trong Merge Request.
 4. **Bấm Save.** Member nhận được thay đổi trong vài giây. Không cần biết commit hay push là gì.
 
@@ -93,7 +93,7 @@ So sánh dựa trên tài liệu công khai của Postman, Bruno và Insomnia t�
 
 **Phiên bản mới nhất: 0.2.0**
 
-Cần **Git trên máy và đã đăng nhập host Git** (ví dụ qua Git Credential Manager). Zenar kiểm tra và hướng dẫn nếu còn thiếu. Linux cần thêm WebKitGTK 4.1 (`libwebkit2gtk-4.1`).
+Cần **Git trên máy và đã đăng nhập host Git**: qua HTTPS (ví dụ Git Credential Manager) hoặc bằng SSH key. Zenar kiểm tra và hướng dẫn nếu còn thiếu. Linux cần thêm WebKitGTK 4.1 (`libwebkit2gtk-4.1`).
 
 | Hệ điều hành | File cần tải |
 | --- | --- |

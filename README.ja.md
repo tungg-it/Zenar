@@ -9,7 +9,7 @@
 ![Built with Tauri + Rust](https://img.shields.io/badge/built%20with-Tauri%20%2B%20Rust-orange)
 ![No telemetry](https://img.shields.io/badge/telemetry-none-green)
 
-**Zenar は無料・ソース公開のデスクトップ API クライアント（Postman・Bruno の代替）で、Collection をチームの Git リポジトリに保存します。Git は裏で動き、表示されるのは Save と Conflict だけ。開発者も QA も BA も使えます。**
+**Zenar は無料・ソース公開のデスクトップ API クライアント（Postman・Bruno の代替）で、Collection をチームの Git リポジトリに保存します。Git は裏で動き、表示されるのは Save と Conflict だけ。開発者も QA も BA も使えます。AI エージェント（Claude Code、Cursor などの MCP クライアント）は Zenar 内蔵の MCP サーバーに接続し、あなたと同じように Collection を扱えます。**
 
 Web サイト：[getzenar.vercel.app](https://getzenar.vercel.app)
 
@@ -17,7 +17,7 @@ Web サイト：[getzenar.vercel.app](https://getzenar.vercel.app)
 
 > 無料 · ソース公開 · アカウント不要。Zenar はネイティブのデスクトップアプリ（Tauri + Rust）で、Electron ではありません。サインインなし、テレメトリなし、独自サーバーなし。オフラインで動作します。
 
-HTTPS で使えるあらゆる Git ホストに対応：GitHub、GitLab.com、セルフホスト GitLab、Gitea、Bitbucket、Forgejo、社内 Git。
+HTTPS または SSH で使えるあらゆる Git ホストに対応：GitHub、GitLab.com、セルフホスト GitLab、Gitea、Bitbucket、Forgejo、社内 Git。
 
 キーワード：API クライアント、REST クライアント、GraphQL クライアント、Postman 代替、Bruno 代替、オフライン API テスト、Git ベースの API コレクション、チーム向け API テストツール、HTTP クライアント デスクトップアプリ。
 
@@ -58,7 +58,7 @@ HTTPS で使えるあらゆる Git ホストに対応：GitHub、GitLab.com、�
 空のリポジトリから共有 Collection まで 3 分：
 
 1. **空のリポジトリを作成**：GitHub、GitLab（セルフホストも可）、Gitea、Bitbucket など。リポジトリにアクセスできる人が Member です。
-2. **その HTTPS URL を Zenar に貼り付け。** Zenar はマシンにある Git と credential helper を使うので、社内プロキシや証明書もそのまま有効です。
+2. **その HTTPS または SSH URL を Zenar に貼り付け**（`https://…`、`git@host:team/repo.git`、`ssh://…`）。Zenar はマシンにある Git、credential helper、SSH 鍵（`~/.ssh/config` のエイリアスも含む）を使うので、社内プロキシや証明書もそのまま有効です。
 3. **Postman からインポート、または Request を作成。** 各 Request は読みやすい YAML ファイル（例：`orders/create-order.yaml`）になり、Git ホストの Web サイト上の Merge Request でそのままレビューできます。
 4. **Save を押す。** チームメイトには数秒で変更が届きます。commit や push の意味を知る必要はありません。
 
@@ -93,7 +93,7 @@ HTTPS で使えるあらゆる Git ホストに対応：GitHub、GitLab.com、�
 
 **最新バージョン：0.2.0**
 
-**Git がインストールされ、Git ホストにサインイン済み**である必要があります（例：Git Credential Manager）。不足があれば Zenar が確認して案内します。Linux では WebKitGTK 4.1（`libwebkit2gtk-4.1`）も必要です。
+**Git がインストールされ、Git ホストにサインイン済み**である必要があります：HTTPS（例：Git Credential Manager）または SSH 鍵で。不足があれば Zenar が確認して案内します。Linux では WebKitGTK 4.1（`libwebkit2gtk-4.1`）も必要です。
 
 | OS | ダウンロードするファイル |
 | --- | --- |

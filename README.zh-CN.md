@@ -9,7 +9,7 @@
 ![Built with Tauri + Rust](https://img.shields.io/badge/built%20with-Tauri%20%2B%20Rust-orange)
 ![No telemetry](https://img.shields.io/badge/telemetry-none-green)
 
-**Zenar 是一款免费、源码公开的桌面 API 客户端（Postman、Bruno 替代品），把 Collection 保存在团队的 Git 仓库中。Git 在后台运行：你只会看到 Save 和 Conflict。开发、测试（QA）和业务分析（BA）都能上手。**
+**Zenar 是一款免费、源码公开的桌面 API 客户端（Postman、Bruno 替代品），把 Collection 保存在团队的 Git 仓库中。Git 在后台运行：你只会看到 Save 和 Conflict。开发、测试（QA）和业务分析（BA）都能上手。AI Agent（Claude Code、Cursor 或任何 MCP 客户端）可通过 Zenar 内置的 MCP 服务器连接，像你一样处理 Collection。**
 
 官网：[getzenar.vercel.app](https://getzenar.vercel.app)
 
@@ -17,7 +17,7 @@
 
 > 免费 · 源码公开 · 无需账号。Zenar 是原生桌面应用（Tauri + Rust），不是 Electron。无需登录，没有遥测，没有自己的服务器。可离线使用。
 
-支持任何通过 HTTPS 访问的 Git 托管：GitHub、GitLab.com、自建 GitLab、Gitea、Bitbucket、Forgejo、企业内部 Git。
+支持任何通过 HTTPS 或 SSH 访问的 Git 托管：GitHub、GitLab.com、自建 GitLab、Gitea、Bitbucket、Forgejo、企业内部 Git。
 
 关键词：API 客户端、REST 客户端、GraphQL 客户端、Postman 替代品、Bruno 替代品、离线 API 测试、基于 Git 的 API 集合、团队 API 测试工具、HTTP 客户端桌面应用。
 
@@ -58,7 +58,7 @@
 从空仓库到团队共享 Collection，只需 3 分钟：
 
 1. **创建一个空仓库**，可以在 GitHub、GitLab（包括自建）、Gitea 或 Bitbucket 上。有仓库权限的人就是成员。
-2. **把它的 HTTPS URL 粘贴到 Zenar。** Zenar 使用你电脑上已有的 Git 和凭据助手，因此公司的代理和证书依然有效。
+2. **把它的 HTTPS 或 SSH URL 粘贴到 Zenar**（`https://…`、`git@host:team/repo.git` 或 `ssh://…`）。Zenar 使用你电脑上已有的 Git、凭据助手和 SSH 密钥，包括 `~/.ssh/config` 中的别名，因此公司的代理和证书依然有效。
 3. **从 Postman 导入或新建 Request。** 每个 Request 都会成为一个易读的 YAML 文件（例如 `orders/create-order.yaml`），可以直接在 Git 托管网站上、在 Merge Request 中审阅。
 4. **点击保存。** 队友几秒内就能收到改动。没人需要知道 commit 或 push 是什么。
 
@@ -93,7 +93,7 @@
 
 **最新版本：0.2.0**
 
-你需要**安装 Git 并登录你的 Git 托管**（例如通过 Git Credential Manager）。如有缺失，Zenar 会检查并引导你。Linux 还需要 WebKitGTK 4.1（`libwebkit2gtk-4.1`）。
+你需要**安装 Git 并登录你的 Git 托管**：通过 HTTPS（例如 Git Credential Manager）或使用 SSH 密钥。如有缺失，Zenar 会检查并引导你。Linux 还需要 WebKitGTK 4.1（`libwebkit2gtk-4.1`）。
 
 | 系统 | 下载文件 |
 | --- | --- |

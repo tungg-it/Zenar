@@ -9,7 +9,7 @@
 ![Built with Tauri + Rust](https://img.shields.io/badge/built%20with-Tauri%20%2B%20Rust-orange)
 ![No telemetry](https://img.shields.io/badge/telemetry-none-green)
 
-**Zenar is a free, source-available desktop API client (a Postman and Bruno alternative) that keeps your Collection in your team's Git repo. Git runs in the background: you only see Save and Conflict. Developers, QA and BAs can all use it.**
+**Zenar is a free, source-available desktop API client (a Postman and Bruno alternative) that keeps your Collection in your team's Git repo. Git runs in the background: you only see Save and Conflict. Developers, QA and BAs can all use it. AI agents (Claude Code, Cursor, any MCP client) connect through Zenar's built-in MCP server and work in your Collection like you do.**
 
 Website: [getzenar.vercel.app](https://getzenar.vercel.app)
 
@@ -17,7 +17,7 @@ Website: [getzenar.vercel.app](https://getzenar.vercel.app)
 
 > Free · Source available · No account. Zenar is a native desktop app (Tauri + Rust), not Electron. No sign-in, no telemetry, no server of its own. Works offline.
 
-Works with any Git host over HTTPS: GitHub, GitLab.com, self-hosted GitLab, Gitea, Bitbucket, Forgejo, in-house Git.
+Works with any Git host over HTTPS or SSH: GitHub, GitLab.com, self-hosted GitLab, Gitea, Bitbucket, Forgejo, in-house Git.
 
 Keywords: API client, REST client, GraphQL client, Postman alternative, Bruno alternative, Insomnia alternative, offline API testing, Git-based API collection, API testing tool for teams, HTTP client desktop app, MCP server for AI agents.
 
@@ -58,7 +58,7 @@ Enough to replace Postman for daily work: send requests, read responses, write s
 From an empty repo to a shared Collection in 3 minutes:
 
 1. **Create an empty repo** on GitHub, GitLab (self-hosted too), Gitea or Bitbucket. Anyone with repo access is a Member.
-2. **Paste its HTTPS URL into Zenar.** Zenar uses the Git and credential helper already on your machine, so your company proxy and certificates still apply.
+2. **Paste its HTTPS or SSH URL into Zenar** (`https://…`, `git@host:team/repo.git` or `ssh://…`). Zenar uses the Git, credential helper and SSH keys already on your machine, including your `~/.ssh/config` aliases, so your company proxy and certificates still apply.
 3. **Import from Postman or create a Request.** Each Request becomes a readable YAML file (for example `orders/create-order.yaml`) you can review right on your Git host's website, in a Merge Request.
 4. **Press Save.** Teammates get the change within seconds. Nobody needs to know what commit or push means.
 
@@ -93,7 +93,7 @@ Based on Postman's, Bruno's and Insomnia's public documentation at the time of w
 
 **Latest version: 0.2.0**
 
-You need **Git installed and signed in to your Git host** (for example via Git Credential Manager). Zenar checks and guides you if anything is missing. Linux also needs WebKitGTK 4.1 (`libwebkit2gtk-4.1`).
+You need **Git installed and signed in to your Git host**: over HTTPS (for example via Git Credential Manager) or with an SSH key. Zenar checks and guides you if anything is missing. Linux also needs WebKitGTK 4.1 (`libwebkit2gtk-4.1`).
 
 | OS | File to download |
 | --- | --- |
